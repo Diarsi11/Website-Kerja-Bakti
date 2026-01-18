@@ -121,4 +121,4 @@ Database menggunakan **MySQL** dan relasi foreign key.
 Project ini dikembangkan secara individu sebagai bagian dari portofolio Web Developer / Fullstack Developer.
 
 ## 📄 Lisensi
-Project ini dibuat untuk keperluan pembelajaran dan portofolio
+Proyek ini dilisensikan di bawah MIT License - lihat file LICENSE untuk detail selengkapnya. Dibuat sebagai dokumentasi pembelajaran dan portofolio pengembangan web.
