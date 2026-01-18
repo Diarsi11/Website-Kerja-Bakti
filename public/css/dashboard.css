@@ -1,0 +1,543 @@
+/* dashboard.css - Responsive Dashboard Styles */
+
+/* Dashboard Main Layout */
+.dashboard-main-content {
+    padding: 6rem 0 2rem;
+    min-height: calc(100vh - 200px);
+}
+
+.dashboard-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 1rem;
+}
+
+/* Dashboard Header */
+.dashboard-header {
+    text-align: center;
+    margin-bottom: 2rem;
+    padding: 0 1rem;
+}
+
+.dashboard-title {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--primary-color);
+    margin-bottom: 2rem;
+    line-height: 1.2;
+}
+
+.dashboard-subtitle {
+    color: #666;
+    font-size: 1rem;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* Dashboard Grid */
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+}
+
+.dashboard-card {
+    background-color: var(--white-color);
+    padding: 1.5rem;
+    border-radius: 12px;
+    box-shadow: var(--shadow-light);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.dashboard-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-medium);
+}
+
+.dashboard-card-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 1.5rem;
+    padding-bottom: 0.8rem;
+    border-bottom: 2px solid var(--border-color);
+}
+
+.dashboard-card-icon {
+    margin-right: 12px;
+    color: var(--primary-color);
+    font-size: 1.4rem;
+}
+
+.dashboard-card-title {
+    font-size: 1.4rem;
+    color: var(--heading-color);
+    font-weight: 600;
+    margin: 0;
+}
+
+/* Profile Info */
+.profile-info-item {
+    display: flex;
+    flex-wrap: wrap;
+    margin-bottom: 0.8rem;
+    font-size: 1rem;
+}
+
+.profile-label {
+    color: var(--primary-color);
+    font-weight: 600;
+    margin-right: 8px;
+    min-width: 80px;
+}
+
+.profile-value {
+    color: var(--text-color);
+    flex: 1;
+}
+
+/* Tables */
+.dashboard-table-container {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    border-radius: 8px;
+    margin: 1rem -1rem;
+    padding: 0 1rem;
+}
+
+.dashboard-table {
+    width: 100%;
+    min-width: 600px;
+    border-collapse: collapse;
+    background: white;
+}
+
+.dashboard-table thead {
+    background-color: var(--light-color);
+}
+
+.dashboard-table th {
+    padding: 1rem;
+    text-align: left;
+    font-weight: 600;
+    color: var(--dark-color);
+    font-size: 0.95rem;
+    text-transform: uppercase;
+    border-bottom: 2px solid var(--border-color);
+}
+
+.dashboard-table td {
+    padding: 1rem;
+    border-bottom: 1px solid var(--border-color);
+    vertical-align: middle;
+}
+
+.dashboard-table tr:last-child td {
+    border-bottom: none;
+}
+
+/* Status Badges */
+.status-badge {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-align: center;
+    min-width: 80px;
+}
+
+.status-success {
+    background-color: #d4edda;
+    color: #155724;
+}
+
+.status-warning {
+    background-color: #fff3cd;
+    color: #856404;
+}
+
+.status-info {
+    background-color: #cce5ff;
+    color: #004085;
+}
+
+/* Empty State */
+.empty-state {
+    text-align: center;
+    padding: 3rem 1rem;
+    color: #6c757d;
+}
+
+.empty-state-icon {
+    font-size: 3rem;
+    color: #dee2e6;
+    margin-bottom: 1rem;
+}
+
+.empty-state-text {
+    font-size: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+/* Dashboard CTA Button */
+.dashboard-cta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--primary-color);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 50px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    margin-top: 1rem;
+    width: 100%;
+}
+
+.dashboard-cta:hover {
+    background-color: #0056b3;
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-medium);
+}
+
+.dashboard-cta i {
+    margin-left: 8px;
+}
+
+/* Responsive Breakpoints */
+@media (min-width: 768px) {
+    .dashboard-main-content {
+        padding: 7rem 0 3rem;
+    }
+    
+    .dashboard-container {
+        padding: 1.5rem;
+    }
+    
+    .dashboard-title {
+        font-size: 2.5rem;
+    }
+    
+    .dashboard-subtitle {
+        font-size: 1.1rem;
+    }
+    
+    .dashboard-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 2rem;
+    }
+    
+    .dashboard-card-full {
+        grid-column: span 2;
+    }
+    
+    .dashboard-table-container {
+        margin: 0;
+        padding: 0;
+    }
+    
+    .dashboard-table {
+        min-width: auto;
+    }
+    
+    .dashboard-cta {
+        width: auto;
+    }
+}
+
+@media (min-width: 992px) {
+    .dashboard-main-content {
+        padding: 8rem 0 4rem;
+    }
+    
+    .dashboard-container {
+        padding: 2rem;
+    }
+    
+    .dashboard-title {
+        font-size: 3rem;
+    }
+    
+    .dashboard-grid {
+        gap: 2.5rem;
+    }
+    
+    .dashboard-card {
+        padding: 2rem;
+    }
+    
+    .dashboard-card-title {
+        font-size: 1.6rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .dashboard-main-content {
+        padding: 5rem 0 1.5rem;
+    }
+    
+    .dashboard-title {
+        font-size: 1.6rem;
+    }
+    
+    .dashboard-card {
+        padding: 1.2rem;
+    }
+    
+    .dashboard-card-title {
+        font-size: 1.2rem;
+    }
+    
+    .profile-info-item {
+        font-size: 1rem;
+    }
+    
+    .dashboard-table th,
+    .dashboard-table td {
+        padding: 0.8rem;
+    }
+}
+
+/* ============================================
+   RESPONSIVE TABLE - CARD VIEW OPTION
+   ============================================ */
+
+/* Table Container Base */
+.dashboard-table-container {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    border-radius: 8px;
+    margin: 1rem -1rem;
+    padding: 0 1rem;
+}
+
+/* Default Table View (Desktop) */
+.table-default-view {
+    display: block;
+}
+
+.dashboard-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    font-size: 0.95rem;
+}
+
+.dashboard-table thead {
+    background-color: var(--light-color);
+}
+
+.dashboard-table th {
+    padding: 1rem 0.8rem;
+    text-align: left;
+    font-weight: 600;
+    color: var(--dark-color);
+    font-size: 0.95rem;
+    text-transform: uppercase;
+    border-bottom: 2px solid var(--border-color);
+    white-space: nowrap;
+}
+
+.dashboard-table td {
+    padding: 1rem 0.8rem;
+    border-bottom: 1px solid var(--border-color);
+    vertical-align: middle;
+}
+
+.dashboard-table tr:last-child td {
+    border-bottom: none;
+}
+
+/* Mobile Card View (Hidden on Desktop) */
+.table-card-view {
+    display: none;
+}
+
+/* Status Badges */
+.status-badge {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-align: center;
+    min-width: 80px;
+}
+
+.status-success {
+    background-color: #d4edda;
+    color: #155724;
+}
+
+.status-warning {
+    background-color: #fff3cd;
+    color: #856404;
+}
+
+.status-info {
+    background-color: #cce5ff;
+    color: #004085;
+}
+
+/* MOBILE VIEW (Card Style) */
+@media (max-width: 767px) {
+    /* Hide default table view on mobile */
+    .table-default-view {
+        display: none;
+    }
+    
+    /* Show card view on mobile */
+    .table-card-view {
+        display: block;
+        margin-top: 1rem;
+    }
+    
+    /* Table Card Styling */
+    .table-card {
+        background: white;
+        border-radius: 8px;
+        padding: 1.2rem;
+        margin-bottom: 1rem;
+        box-shadow: var(--shadow-light);
+        border: 1px solid var(--border-color);
+        transition: transform 0.2s ease;
+    }
+    
+    .table-card:hover {
+        transform: translateY(-2px);
+        box-shadow: var(--shadow-medium);
+    }
+    
+    .table-card-item {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        padding: 0.7rem 0;
+        border-bottom: 1px solid #f0f0f0;
+    }
+    
+    .table-card-item:last-child {
+        border-bottom: none;
+    }
+    
+    .table-card-label {
+        font-weight: 600;
+        color: var(--primary-color);
+        font-size: 0.9rem;
+        min-width: 100px;
+        flex-shrink: 0;
+    }
+    
+    .table-card-value {
+        flex: 1;
+        text-align: right;
+        font-size: 1rem;
+        word-break: break-word;
+        padding-left: 1rem;
+    }
+    
+    /* Status badge in card view */
+    .table-card-value .status-badge {
+        margin-top: 2px;
+        display: inline-block;
+        font-size: 0.95rem; /* Sedikit lebih besar */
+        padding: 5px 12px; /* Padding lebih besar */
+    }
+    
+    /* Remove table container padding for card view */
+    .dashboard-table-container {
+        margin: 0;
+        padding: 0;
+    }
+}
+
+/* Tablet Optimization */
+@media (min-width: 768px) and (max-width: 991px) {
+    .dashboard-table {
+        font-size: 0.9rem;
+    }
+    
+    .dashboard-table th,
+    .dashboard-table td {
+        padding: 0.8rem 0.6rem;
+    }
+    
+    .status-badge {
+        font-size: 0.85rem;
+        padding: 3px 8px;
+        min-width: 70px;
+    }
+}
+
+/* Desktop Optimization */
+@media (min-width: 992px) {
+    .dashboard-table {
+        font-size: 1rem;
+    }
+    
+    .dashboard-table th,
+    .dashboard-table td {
+        padding: 1.2rem 1rem;
+    }
+}
+
+/* Small Mobile Optimization */
+@media (max-width: 480px) {
+    .table-card {
+        padding: 1rem;
+    }
+    
+    .table-card-item {
+        padding: 0.6rem 0;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .table-card-label {
+        min-width: auto;
+        margin-bottom: 4px;
+        font-size: 0.95rem;
+    }
+    
+    .table-card-value {
+        text-align: left;
+        padding-left: 0;
+        width: 100%;
+    }
+    
+    .status-badge {
+        font-size: 0.85rem;
+        padding: 3px 8px;
+        min-width: 70px;
+    }
+}
+
+/* Empty State Styling */
+.empty-state {
+    text-align: center;
+    padding: 3rem 1rem;
+    color: #6c757d;
+}
+
+.empty-state-icon {
+    font-size: 3rem;
+    color: #dee2e6;
+    margin-bottom: 1rem;
+}
+
+.empty-state-text {
+    font-size: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+/* Responsive for empty state */
+@media (max-width: 767px) {
+    .empty-state {
+        padding: 2rem 1rem;
+    }
+    
+    .empty-state-icon {
+        font-size: 2.5rem;
+    }
+}

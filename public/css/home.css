@@ -1,0 +1,1195 @@
+/* ============================================
+   AksiSukaMaju - CSS Utama (Revisi Responsif)
+   ============================================ */
+
+/* 1. VARIABLES & RESET */
+:root {
+    --primary-color: #007bff; /* Biru cerah */
+    --secondary-color: #28a745; /* Hijau untuk aksi */
+    --dark-color: #212529; /* Hampir hitam */
+    --light-color: #f8f9fa; /* Abu-abu terang */
+    --white-color: #ffffff;
+    --text-color: #343a40; /* Teks abu-abu gelap */
+    --heading-color: #343a40;
+    --border-color: #dee2e6;
+    --shadow-light: 0 4px 15px rgba(0, 0, 0, 0.08);
+    --shadow-medium: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+}
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    background-color: var(--light-color);
+    color: var(--text-color);
+    line-height: 1.6;
+    overflow-x: hidden;
+    width: 100%;
+}
+
+/* 2. TYPOGRAPHY */
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Poppins', sans-serif;
+    color: var(--heading-color);
+    margin-bottom: 1rem;
+    font-weight: 700;
+}
+
+h1 { 
+    font-size: 3.5rem; 
+    line-height: 1.2;
+}
+
+h2 { 
+    font-size: 2.5rem; 
+}
+
+h3 { 
+    font-size: 1.8rem; 
+}
+
+p {
+    margin-bottom: 1rem;
+}
+
+a {
+    text-decoration: none;
+    color: var(--primary-color);
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: var(--secondary-color);
+}
+
+.text-white { color: var(--white-color); }
+
+/* 3. LAYOUT */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+}
+
+.section {
+    padding: 5rem 0;
+    text-align: center;
+}
+
+.section-subtitle {
+    font-size: 1.25rem;
+    color: #6c757d;
+    margin-bottom: 3rem;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.bg-light { background-color: var(--light-color); }
+.bg-primary { background-color: var(--primary-color); }
+
+/* 4. BUTTONS */
+.cta-button {
+    display: inline-block;
+    background-color: var(--secondary-color);
+    color: var(--white-color);
+    padding: 1rem 2rem;
+    border-radius: 50px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    border: none;
+    box-shadow: var(--shadow-light);
+    text-align: center;
+}
+
+.cta-button:hover {
+    background-color: #218838;
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-medium);
+}
+
+.cta-button i {
+    margin-left: 10px;
+}
+
+.cta-button-secondary {
+    display: inline-block;
+    margin: 3rem;
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    padding: 1rem 2rem;
+    border-radius: 50px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    border: none;
+    box-shadow: var(--shadow-light);
+}
+
+.cta-button-secondary:hover {
+    background-color: #0056b3;
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-medium);
+}
+
+.cta-button-outline {
+    display: inline-block;
+    background: transparent;
+    color: var(--white-color);
+    padding: 1rem 2rem;
+    border-radius: 50px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    border: 2px solid var(--white-color);
+    margin-left: 1rem;
+}
+
+.cta-button-outline:hover {
+    background-color: var(--white-color);
+    color: var(--primary-color);
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-medium);
+}
+
+.cta-buttons-group {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    margin-top: 2rem;
+    flex-wrap: wrap;
+}
+
+/* 5. NAVBAR */
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: var(--dark-color);
+    padding: 15px 0;
+    z-index: 1000;
+    box-shadow: var(--shadow-light);
+}
+
+.navbar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar .logo {
+    display: flex;
+    align-items: center;
+}
+
+.navbar .logo a {
+    color: var(--white-color);
+    font-size: 1.8rem;
+    font-weight: 700;
+    text-decoration: none;
+    letter-spacing: 1px;
+}
+
+.navbar .nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.navbar .nav-links li a {
+    color: var(--white-color);
+    text-decoration: none;
+    font-weight: 600;
+    padding: 5px 0;
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+.navbar .nav-links li a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    background: var(--secondary-color);
+    bottom: 0;
+    left: 0;
+    transition: width 0.3s ease;
+}
+
+.navbar .nav-links li a:hover::after {
+    width: 100%;
+}
+
+.navbar .nav-links li a:hover {
+    color: var(--secondary-color);
+}
+
+.navbar .user-icon {
+    font-size: 1.1rem;
+    margin-left: 10px;
+}
+
+.navbar .user-icon i {
+    margin-right: 5px;
+}
+
+/* Dropdown Menu */
+.navbar .nav-links li {
+    position: relative;
+}
+
+.navbar .dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    background-color: var(--white-color);
+    box-shadow: var(--shadow-light);
+    border-radius: 8px;
+    min-width: 160px;
+    z-index: 1000;
+    list-style: none;
+    padding: 0.5rem 0;
+    margin-top: 0.5rem;
+}
+
+.navbar .dropdown-menu li a {
+    color: var(--text-color);
+    padding: 0.8rem 1.2rem;
+    display: block;
+    text-decoration: none;
+    transition: background-color 0.2s ease;
+    font-weight: 400;
+}
+
+.navbar .dropdown-menu li a:hover {
+    background-color: var(--light-color);
+}
+
+.navbar .nav-links li:hover .dropdown-menu {
+    display: block;
+}
+
+.navbar .user-icon i.fas.fa-caret-down {
+    margin-left: 8px;
+    font-size: 0.9em;
+}
+
+/* Hamburger Menu */
+.hamburger {
+    display: none;
+    font-size: 1.8rem;
+    color: var(--white-color);
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.hamburger.active {
+    transform: rotate(90deg);
+}
+
+/* 6. HERO SECTION */
+.hero {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.hero-video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: -1;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    color: var(--white-color);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 0 1.5rem;
+}
+
+.hero-overlay h1 {
+    font-size: 4.5rem;
+    margin-bottom: 1.5rem;
+    line-height: 1.2;
+    font-weight: 700;
+    color: var(--white-color);
+}
+
+.hero-overlay p {
+    font-size: 1.5rem;
+    margin-bottom: 3rem;
+    max-width: 700px;
+    opacity: 0.9;
+    margin: 0 auto 3rem auto;
+}
+
+/* 7. INTRODUCTION/ABOUT SECTION */
+.intro-about {
+    background-color: var(--white-color);
+    padding: 6rem 0;
+}
+
+.intro-about h2 {
+    font-size: 2.8rem;
+    margin-bottom: 1.5rem;
+}
+
+.intro-about .lead {
+    font-size: 1.3rem;
+    max-width: 800px;
+    margin: 0 auto 3rem auto;
+    color: #555;
+}
+
+.stats-grid {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 2rem;
+    margin-top: 3rem;
+}
+
+.stat-item {
+    text-align: center;
+    flex: 1 1 250px;
+    padding: 1.5rem;
+    border-radius: 10px;
+    background-color: var(--light-color);
+    box-shadow: var(--shadow-light);
+    transition: transform 0.3s ease;
+}
+
+.stat-item:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-medium);
+}
+
+.stat-item .icon-lg {
+    font-size: 3.5rem;
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+}
+
+.stat-item h3 {
+    font-size: 2.2rem;
+    margin-bottom: 0.5rem;
+    color: var(--secondary-color);
+}
+
+.stat-item p {
+    font-size: 1.1rem;
+    color: #666;
+}
+
+/* 8. KEGIATAN SECTION */
+.kegiatan {
+    background-color: var(--light-color);
+    padding: 6rem 0;
+}
+
+.kegiatan h2 {
+    font-size: 2.8rem;
+    margin-bottom: 1rem;
+}
+
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2.5rem;
+    margin-top: 3rem;
+    justify-content: center;
+}
+
+.card {
+    background: var(--white-color);
+    border-radius: 12px;
+    box-shadow: var(--shadow-light);
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-align: left;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    box-shadow: var(--shadow-medium);
+}
+
+.card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}
+
+.card-content {
+    padding: 1.5rem;
+}
+
+.card-content h3 {
+    font-size: 1.7rem;
+    margin-bottom: 0.8rem;
+    color: var(--primary-color);
+}
+
+.card-content p {
+    font-size: 1rem;
+    color: #555;
+    margin-bottom: 1.2rem;
+    line-height: 1.5;
+}
+
+.card-content .read-more {
+    color: var(--secondary-color);
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+}
+
+.card-content .read-more:hover {
+    text-decoration: underline;
+}
+
+.card-content .read-more i {
+    margin-left: 5px;
+    font-size: 0.9rem;
+}
+
+/* 9. CALL TO ACTION SECTION */
+.call-to-action {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    padding: 6rem 0;
+}
+
+.call-to-action h2 {
+    font-size: 3rem;
+    color: var(--white-color);
+    margin-bottom: 1.5rem;
+}
+
+.call-to-action .lead {
+    font-size: 1.4rem;
+    max-width: 900px;
+    margin: 0 auto 2.5rem auto;
+    opacity: 0.9;
+}
+
+/* 10. ABOUT US SECTION */
+.tentang {
+    background-color: var(--white-color);
+    padding: 6rem 0;
+}
+
+.tentang h2 {
+    font-size: 2.8rem;
+    margin-bottom: 2.5rem;
+}
+
+.about-content {
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+    text-align: left;
+    flex-wrap: wrap;
+}
+
+.about-text {
+    flex: 1;
+    min-width: 300px;
+}
+
+.about-text p {
+    font-size: 1.1rem;
+    margin-bottom: 1.2rem;
+    color: #555;
+}
+
+.about-text p strong {
+    color: var(--dark-color);
+}
+
+.about-image {
+    flex: 1;
+    min-width: 300px;
+    text-align: center;
+}
+
+.about-image img {
+    max-width: 100%;
+    border-radius: 15px;
+    box-shadow: var(--shadow-medium);
+}
+
+/* 11. FOOTER */
+.footer {
+    background-color: var(--dark-color);
+    color: var(--white-color);
+    padding: 4rem 0 2rem 0;
+    font-size: 0.95rem;
+}
+
+.footer .container {
+    text-align: left;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2.5rem;
+    margin-bottom: 3rem;
+}
+
+.footer-col h3 {
+    color: var(--white-color);
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+    font-weight: 600;
+}
+
+.footer-col p {
+    color: rgba(255, 255, 255, 0.7);
+    margin-bottom: 1rem;
+}
+
+.footer-col ul {
+    list-style: none;
+}
+
+.footer-col ul li {
+    margin-bottom: 0.8rem;
+}
+
+.footer-col ul li a {
+    color: rgba(255, 255, 255, 0.7);
+    transition: color 0.3s ease;
+}
+
+.footer-col ul li a:hover {
+    color: var(--secondary-color);
+    text-decoration: underline;
+}
+
+.footer-col .social-icons {
+    margin-top: 1.5rem;
+}
+
+.footer-col .social-icons a {
+    color: var(--white-color);
+    font-size: 1.3rem;
+    margin-right: 15px;
+    transition: color 0.3s ease;
+}
+
+.footer-col .social-icons a:hover {
+    color: var(--secondary-color);
+}
+
+.footer-col p i {
+    margin-right: 8px;
+    color: var(--secondary-color);
+}
+
+.footer-bottom {
+    text-align: center;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding-top: 2rem;
+    margin-top: 2rem;
+    color: rgba(255, 255, 255, 0.6);
+}
+
+/* 12. DONASI SECTION FIX */
+#donasi {
+    min-height: auto;
+    display: flex;
+    align-items: center;
+    padding: 6rem 0;
+}
+
+#donasi .container {
+    text-align: center;
+}
+
+/* 13. IMAGE RESPONSIVENESS */
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* ============================================
+   RESPONSIVE DESIGN
+   ============================================ */
+
+/* Tablet (max-width: 992px) */
+@media (max-width: 992px) {
+    h1 { font-size: 3rem; }
+    h2 { font-size: 2.2rem; }
+    h3 { font-size: 1.6rem; }
+    
+    .navbar .nav-links {
+        gap: 20px;
+    }
+    
+    .hero-overlay h1 {
+        font-size: 3.5rem;
+    }
+    
+    .hero-overlay p {
+        font-size: 1.3rem;
+    }
+    
+    .section {
+        padding: 4rem 0;
+    }
+    
+    .intro-about,
+    .kegiatan,
+    .call-to-action,
+    .tentang {
+        padding: 4rem 0;
+    }
+    
+    .intro-about .lead,
+    .call-to-action .lead {
+        font-size: 1.2rem;
+    }
+    
+    .about-content {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .about-text p {
+        text-align: center;
+    }
+}
+
+/* Mobile (max-width: 768px) */
+@media (max-width: 768px) {
+    h1 { font-size: 2.5rem; }
+    h2 { font-size: 2rem; }
+    h3 { font-size: 1.4rem; }
+    
+    .container {
+        padding: 0 1rem !important;
+    }
+    
+    /* Hero Section */
+    .hero {
+        height: 70vh;
+        min-height: 500px;
+    }
+    
+    .hero-overlay h1 {
+        font-size: 2.2rem;
+        padding: 0 1rem;
+        word-wrap: break-word;
+        overflow-wrap: break-word;
+    }
+    
+    .hero-overlay p {
+        font-size: 1rem;
+        padding: 0 1rem;
+        margin-bottom: 2rem;
+    }
+    
+    .hero .cta-button {
+        padding: 0.8rem 1.5rem;
+        font-size: 0.95rem;
+    }
+    
+    /* Navbar */
+    .navbar {
+        padding: 10px 0;
+    }
+    
+    .navbar .logo a {
+        font-size: 1.4rem;
+    }
+    
+    .navbar .nav-links {
+        position: fixed;
+        top: 60px;
+        left: 0;
+        right: 0;
+        background: var(--dark-color);
+        flex-direction: column;
+        gap: 0;
+        padding: 0;
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.3s ease;
+        z-index: 999;
+    }
+    
+    .navbar .nav-links.active {
+        max-height: 400px;
+        padding: 1rem 0;
+        overflow-y: auto;
+    }
+    
+    .navbar .nav-links li {
+        width: 100%;
+        text-align: center;
+        margin: 0;
+    }
+    
+    .navbar .nav-links li a {
+        display: block;
+        padding: 12px 20px;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+    
+    .navbar .nav-links li:last-child a {
+        border-bottom: none;
+    }
+    
+    .navbar .dropdown-menu {
+        position: static;
+        box-shadow: none;
+        background-color: transparent;
+        border-radius: 0;
+        margin-top: 0;
+        min-width: unset;
+        text-align: center;
+        display: block;
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.3s ease;
+    }
+    
+    .navbar .nav-links li:hover .dropdown-menu {
+        display: block;
+        max-height: 200px;
+    }
+    
+    .navbar .dropdown-menu li a {
+        color: rgba(255, 255, 255, 0.8);
+        padding-left: 2rem;
+    }
+    
+    .navbar .user-icon i.fas.fa-caret-down {
+        display: none;
+    }
+    
+    .hamburger {
+        display: block;
+        z-index: 1000;
+    }
+    
+    /* Stats Grid */
+    .stats-grid {
+        flex-direction: column;
+        align-items: center;
+        gap: 1.5rem;
+    }
+    
+    .stat-item {
+        width: 90%;
+        max-width: 300px;
+        padding: 1.2rem;
+    }
+    
+    .stat-item h3 {
+        font-size: 1.8rem;
+    }
+    
+    .stat-item p {
+        font-size: 1rem;
+    }
+    
+    /* Cards Grid */
+    .cards-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+        padding: 0 1rem;
+    }
+    
+    .card {
+        margin: 0 auto;
+        max-width: 350px;
+    }
+    
+    .card img {
+        height: 180px;
+    }
+    
+    .card-content {
+        padding: 1.2rem;
+    }
+    
+    /* CTA Buttons */
+    .cta-buttons-group {
+        flex-direction: column;
+        gap: 1rem;
+        padding: 0 1rem;
+    }
+    
+    .cta-button,
+    .cta-button-outline {
+        width: 100%;
+        max-width: 300px;
+        margin: 0 auto !important;
+    }
+    
+    .cta-button-secondary {
+        margin: 2rem auto !important;
+        display: block;
+        width: 90%;
+        max-width: 300px;
+    }
+    
+    /* Sections */
+    .section {
+        padding: 3rem 0 !important;
+    }
+    
+    .intro-about,
+    .kegiatan,
+    .tentang,
+    .call-to-action {
+        padding: 3rem 0 !important;
+    }
+    
+    .section-subtitle {
+        font-size: 1rem;
+        padding: 0 1rem;
+        margin-bottom: 2rem;
+    }
+    
+    /* About Section */
+    .about-content {
+        gap: 2rem;
+        padding: 0 1rem;
+    }
+    
+    .about-text,
+    .about-image {
+        min-width: 100%;
+    }
+    
+    .about-text p {
+        font-size: 1rem;
+        text-align: justify;
+    }
+    
+    /* Footer */
+    .footer {
+        padding: 2.5rem 0 1.5rem 0;
+    }
+    
+    .footer-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 2rem;
+        padding: 0 1rem;
+    }
+    
+    .footer-col {
+        margin-bottom: 1.5rem;
+    }
+    
+    .footer-col ul {
+        padding-left: 0;
+    }
+    
+    .social-icons {
+        justify-content: center;
+        display: flex;
+        gap: 1rem;
+    }
+    
+    .footer-bottom {
+        padding-top: 1.5rem;
+        margin-top: 1.5rem;
+        font-size: 0.85rem;
+    }
+    
+    /* Donasi Section */
+    #donasi {
+        padding: 3rem 0 !important;
+    }
+}
+
+/* Small Mobile (max-width: 480px) */
+@media (max-width: 480px) {
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.6rem; }
+    h3 { font-size: 1.3rem; }
+    
+    body {
+        font-size: 0.95rem;
+    }
+    
+    .hero {
+        height: 60vh;
+        min-height: 400px;
+    }
+    
+    .hero-overlay h1 {
+        font-size: 1.8rem;
+    }
+    
+    .hero-overlay p {
+        font-size: 0.9rem;
+    }
+    
+    .cta-button,
+    .cta-button-outline,
+    .cta-button-secondary {
+        font-size: 0.9rem;
+        padding: 0.7rem 1.2rem;
+    }
+    
+    .stat-item {
+        padding: 1rem;
+    }
+    
+    .card-content h3 {
+        font-size: 1.4rem;
+    }
+    
+    .lead {
+        font-size: 1rem !important;
+    }
+}
+
+/* Extra Small Mobile (max-width: 375px) */
+@media (max-width: 375px) {
+    .hero-overlay h1 {
+        font-size: 1.6rem;
+    }
+    
+    h2 {
+        font-size: 1.4rem;
+    }
+    
+    .container {
+        padding: 0 0.8rem !important;
+    }
+    
+    .cta-buttons-group {
+        padding: 0;
+    }
+    
+    .cta-button,
+    .cta-button-outline {
+        max-width: 100%;
+    }
+}
+
+/* ============================================
+   DROPDOWN MENU FIX FOR MOBILE - NAVBAR STRUCTURE
+   ============================================ */
+
+/* Tablet & Desktop - Hover dropdown */
+@media (min-width: 769px) {
+    .navbar .nav-links li {
+        position: relative;
+    }
+
+    .navbar .dropdown-menu {
+        display: none;
+        position: absolute;
+        top: 100%;
+        right: 0;
+        left: auto;
+        background-color: var(--white-color);
+        box-shadow: var(--shadow-medium);
+        border-radius: 8px;
+        min-width: 180px; /* Slightly wider */
+        z-index: 1000;
+        list-style: none;
+        padding: 0.5rem 0;
+        margin-top: 10px; /* Add gap between trigger and dropdown */
+        opacity: 0;
+        visibility: hidden;
+        transform: translateY(-10px);
+        transition: all 0.3s ease;
+        border: 1px solid var(--border-color);
+    }
+    
+    .navbar .dropdown-menu li a {
+        color: var(--text-color) !important;
+        padding: 0.8rem 1.5rem !important;
+        display: block;
+        text-decoration: none;
+        transition: all 0.2s ease;
+        font-weight: 500;
+        border-left: 3px solid transparent;
+    }
+    
+    .navbar .dropdown-menu li a:hover {
+        background-color: rgba(40, 167, 69, 0.1) !important;
+        color: var(--secondary-color) !important;
+        border-left-color: var(--secondary-color);
+        padding-left: 1.8rem !important;
+    }
+    
+    /* Show dropdown on hover */
+    .navbar .nav-links li:hover .dropdown-menu {
+        display: block;
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0);
+        transition-delay: 0.1s; /* Small delay for smoothness */
+    }
+
+    /* Create invisible padding area to prevent immediate hide */
+    .navbar .dropdown-menu::before {
+        content: '';
+        position: absolute;
+        top: -10px;
+        left: 0;
+        right: 0;
+        height: 20px;
+        background: transparent;
+    }
+
+    /* Dropdown items styling */
+    .navbar .dropdown-menu li {
+        margin: 0;
+        padding: 0;
+    }
+    
+    /* Style for user icon with dropdown */
+    /* User icon with better spacing */
+    .navbar .user-icon {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 5px 10px;
+        border-radius: 4px;
+        transition: background-color 0.3s ease;
+    }
+
+/* Caret animation */
+    .navbar .user-icon i.fa-caret-down {
+        margin-left: 5px;
+        font-size: 0.9em;
+        transition: transform 0.3s ease;
+    }
+    
+    .navbar .nav-links li:hover .user-icon i.fa-caret-down {
+        transform: rotate(180deg);
+    }
+    
+    /* Add hover effect for the entire dropdown area */
+    .navbar .nav-links li:has(.dropdown-menu):hover::after {
+        content: '';
+        position: absolute;
+        bottom: -10px;
+        left: 0;
+        right: 0;
+        height: 20px;
+        background: transparent;
+        z-index: 1001;
+    }
+}
+
+/* Mobile (max-width: 768px) */
+@media (max-width: 768px) {
+    /* Dropdown container - Hidden by default */
+    .navbar .dropdown-menu {
+        position: static !important;
+        display: none !important;
+        background-color: rgba(33, 37, 41, 0.95) !important;
+        box-shadow: none !important;
+        border-radius: 0 !important;
+        margin-top: 0 !important;
+        min-width: 100% !important;
+        width: 100% !important;
+        padding: 0 !important;
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.3s ease;
+    }
+    
+    /* Show dropdown when active */
+    .navbar .dropdown-menu.active {
+        display: block !important;
+        max-height: 200px;
+    }
+    
+    /* Dropdown items styling */
+    .navbar .dropdown-menu li {
+        width: 100%;
+        text-align: center;
+        margin: 0 !important;
+    }
+    
+    .navbar .dropdown-menu li a {
+        color: rgba(255, 255, 255, 0.9) !important;
+        padding: 12px 20px !important;
+        display: block;
+        text-align: left;
+        padding-left: 40px !important;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1) !important;
+        background-color: transparent !important;
+    }
+    
+    .navbar .dropdown-menu li:last-child a {
+        border-bottom: none !important;
+    }
+    
+    .navbar .dropdown-menu li a:hover {
+        background-color: rgba(255, 255, 255, 0.1) !important;
+        color: var(--secondary-color) !important;
+    }
+    
+    /* User menu item styling */
+    .navbar .nav-links li:has(.dropdown-menu) {
+        position: relative;
+    }
+    
+    /* Add dropdown arrow for mobile */
+    .navbar .nav-links li:has(.dropdown-menu) > a::after {
+        font-family: 'Font Awesome 6 Free';
+        font-weight: 900;
+        position: absolute;
+        right: 20px;
+        color: var(--white-color);
+    }
+    
+    .navbar .nav-links li:has(.dropdown-menu) > a.active::after {
+        transform: translateY(-50%) rotate(180deg);
+    }
+    
+    /* Hide original caret in mobile */
+    .navbar .user-icon i.fa-caret-down {
+        display: none;
+    }
+    
+    /* Ensure proper spacing for user icon */
+    .navbar .user-icon i.fa-user-circle {
+        margin-right: 8px;
+    }
+}

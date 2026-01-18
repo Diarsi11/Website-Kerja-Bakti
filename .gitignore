@@ -1,0 +1,6 @@
+/vendor
+/writable
+.env
+/public/uploads
+/public/phpinfo.php
+.vscode
